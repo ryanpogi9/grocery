@@ -11,7 +11,7 @@ import mainpackage.mainpage;
 
 /**
  *
- * @author LAGARBE
+ * @author RYAN
  */
 public class registerpage extends javax.swing.JFrame {
 
@@ -117,6 +117,11 @@ public class registerpage extends javax.swing.JFrame {
         jLabel18.setBounds(600, 80, 410, 30);
 
         nm.setHorizontalAlignment(javax.swing.JTextField.LEFT);
+        nm.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                nmActionPerformed(evt);
+            }
+        });
         jPanel1.add(nm);
         nm.setBounds(710, 290, 210, 30);
 
@@ -289,7 +294,8 @@ public class registerpage extends javax.swing.JFrame {
             "Success",
             JOptionPane.INFORMATION_MESSAGE);
 
-       config con = new config();
+       
+        config con = new config();
        String sql = "INSERT INTO tbl_users(name, email, pass, type, status)VALUES (?, ?, ?, ?, ?)";
        con.addRecord(sql, nm.getText(), em.getText(), ps.getText() , "Admin", "Pending");
        
@@ -305,6 +311,10 @@ public class registerpage extends javax.swing.JFrame {
        mainpage main = new mainpage();
        main.setVisible(true);
     }//GEN-LAST:event_jButton2MouseClicked
+
+    private void nmActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_nmActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_nmActionPerformed
     
     
     

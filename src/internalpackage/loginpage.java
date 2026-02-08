@@ -65,7 +65,7 @@ public class loginpage extends javax.swing.JFrame {
         jLabel16.setFont(new java.awt.Font("Tahoma", 3, 24)); // NOI18N
         jLabel16.setForeground(new java.awt.Color(255, 255, 255));
         jLabel16.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel16.setText("HELLO NEIGHBOR");
+        jLabel16.setText("HELLO LOVE Y'ALL");
         jPanel1.add(jLabel16);
         jLabel16.setBounds(280, 50, 440, 30);
 
